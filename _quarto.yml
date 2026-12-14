@@ -2,6 +2,8 @@ project:
   type: website        # diz ao Quarto que isto é um site (e não um documento só)
   output-dir: docs     # "docs" = o Quarto gera o site na pasta docs/, de onde o GitHub Pages vai publicar.
                        #   (o padrão do Quarto seria "_site", que o Pages não reconhece)
+  resources: 
+    - .nojekyll        
 
 lang: pt               # textos automáticos do quarto em português
 
