@@ -85,15 +85,11 @@ As monitorias são parte integrante da disciplina, e não um recurso opcional de
 
 | Monitor(a) | Turma |
 |---|---|
-| Dara Aparecida Vilela Pinto | Vespertino |
-| Felipe José Miguel Garcia | Vespertino |
-| Flora Araujo Costa | Noturno |
-| Gabriel Pinho Brochado | Noturno |
-| Gabriel Rodrigues | Noturno |
-
-<!-- ESCOLHA: para mostrar o e-mail, troque o nome por um link, por exemplo:
-[Nome do Monitor](mailto:email@usp.br)
-Atenção: e-mails em site público costumam atrair spam. -->
+| [Dara Aparecida Vilela Pinto](mailto:vileladara@usp.br) | Vespertino |
+| [Felipe José Miguel Garcia](mailto:felipejmgarcia@usp.br) | Vespertino |
+| [Flora Araujo Costa](mailto:floraaraujo@usp.br) | Noturno |
+| [Gabriel Pinho Brochado](mailto:gabrielpinho@usp.br) | Noturno |
+| [Gabriel Rodrigues dos Santos](mailto:rds.gabs@usp.br) | Noturno |
 
 ## Software e organização do trabalho
 
