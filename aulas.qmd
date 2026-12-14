@@ -1,0 +1,289 @@
+---
+title: "Aulas e Labs"
+---
+
+---
+title: "Programa da disciplina"
+toc-depth: 3                  # o Sumário mostra Partes (##) e, dentro delas, os Tópicos (###)
+toc-expand: 1                 # ESCOLHA: os Tópicos ficam recolhidos até você abrir a Parte; true = tudo aberto
+---
+
+<!-- ================================================================
+  COMO ESTA PÁGINA FUNCIONA
+  - "## Parte ..."   = seção. Aparece no Sumário à esquerda.
+  - "### Tópico N — ... {#topico-N}" = tópico. Aparece no Sumário,
+    dentro da sua Parte. O {#topico-N} é o "endereço" do tópico
+    (sem acento e sem espaço), usado pelo Sumário e por links diretos.
+  - Embaixo de cada tópico, uma caixa que abre e fecha:
+      ::: {.callout-note collapse="true"}
+      ## Título da caixa      <- dentro da caixa, o "##" vira o título dela
+      texto...
+      :::
+  - collapse="true" = começa FECHADA;  collapse="false" = começa ABERTA
+================================================================= -->
+
+::: {.botoes-abrir}
+[Abrir todos]{#abrir-todos .btn .btn-sm .btn-outline-primary}
+[Fechar todos]{#fechar-todos .btn .btn-sm .btn-outline-secondary}
+:::
+
+[PG]{.badge .text-bg-warning} = leitura ou entrega adicional para FLS 5028 (pós-graduação).
+
+## Parte I — Fundamentos Matemáticos (Tópicos 1–2)
+
+Duas semanas de ferramental matemático.
+
+### Tópico 1 — Ganhando confiança com a notação {#topico-1}
+
+::: {.callout-note collapse="true"}
+## Semana 1 · Lab diagnóstico (sem nota)
+
+**Conteúdo.** Tradução de equações em parágrafos escritos; ordem das operações; fatoração, cancelamento, expansão, potências e raízes; funções, linearidade e não-linearidade; indexação simples e por grupo; somatório e produto.
+
+**Por que importa.** O operador de somatório aparece em quase toda semana do curso. A notação de função introduzida aqui é a mesma das funções de densidade do Tópico 6.
+
+**Laboratório.** Explicando teorias com funções.
+
+**Leituras.** Gill, cap. 1; Moore e Siegel, cap. 1–3; Wooldridge, Apêndice A.
+
+<!-- MATERIAIS: quando tiver os arquivos em arquivos/, tire o comentário.
+Copie esta linha para os outros tópicos, trocando os números.
+[Slides](arquivos/slides-01.pdf){.btn .btn-sm .btn-primary} [Do-file do lab](arquivos/lab-00.do){.btn .btn-sm .btn-outline-primary}
+-->
+:::
+
+### Tópico 2 — Cálculo diferencial, integral e álgebra matricial {#topico-2}
+
+::: {.callout-note collapse="true"}
+## Semana 2 · Lab 1
+
+**Conteúdo.** Derivada: noção e regras básicas; regra do produto, do quociente e da cadeia; derivadas parciais; otimização irrestrita (condição de primeira ordem). Noção de integral definida como área sob a curva. Matrizes: adição, multiplicação, transposição, inversa; vetores.
+
+**Por que importa.** A condição de primeira ordem minimiza a soma dos quadrados dos resíduos (Tópico 11). A notação matricial permite escrever o estimador de MQO em uma linha:
+
+$$
+\hat{\boldsymbol{\beta}} = (\mathbf{X}'\mathbf{X})^{-1}\mathbf{X}'\mathbf{y}
+$$
+
+**Laboratório.** Otimização numérica à mão e em Stata: minimizar a soma dos quadrados por busca em grade e comparar com a solução analítica. Áreas sob curvas por aproximação numérica. Operações matriciais com `matrix` e `mata`.
+
+**Leituras.** Gill, cap. 3–4; Moore e Siegel, cap. 5, 6, 12; [PG]{.badge .text-bg-warning} Moore e Siegel, cap. 15; [PG]{.badge .text-bg-warning} Wooldridge, Apêndice D.
+:::
+
+## Parte II — Probabilidade (Tópicos 3–8)
+
+### Tópico 3 — Fundamentos da probabilidade {#topico-3}
+
+::: {.callout-note collapse="true"}
+## Semana 3 · Lab 2
+
+**Conteúdo.** Experimento aleatório, espaço amostral e eventos; operações com eventos; axiomas de Kolmogorov e as regras que deles decorrem; regra da adição e da complementaridade; métodos de contagem — princípio multiplicativo, permutações e combinações; interpretações clássica, frequentista e subjetiva da probabilidade.
+
+**Por que importa.** Por que a interpretação escolhida importa: a divergência entre frequentistas e bayesianos sobre o que um intervalo de confiança afirma depende desta base teórica.
+
+**Laboratório.** Simulação de experimentos aleatórios em Stata; frequência relativa convergindo para probabilidade; problemas de contagem aplicados a amostragem.
+
+**Leituras.** Blitzstein e Hwang, cap. 1 — Probability and Counting; Gill, cap. 7; Moore e Siegel, cap. 9.
+:::
+
+### Tópico 4 — Probabilidade condicional, independência e Regra de Bayes {#topico-4}
+
+::: {.callout-note collapse="true"}
+## Semana 4 · Lab 3
+
+**Conteúdo.** Probabilidade condicional e sua definição; regra da multiplicação; independência e independência condicional; lei da probabilidade total; Regra de Bayes; razões de chances e sua interpretação.
+
+**Aplicações.** Sensibilidade, especificidade e valor preditivo de testes diagnósticos em saúde pública; a falácia da taxa-base; erro de pesquisa eleitoral.
+
+**Por que importa.** A esperança condicional, que aparece no Tópico 8, é a definição formal do que uma reta de regressão estima.
+
+**Laboratório.** Tabelas de contingência e probabilidades condicionais a partir de dados reais; simulação da falácia da taxa-base com prevalências.
+
+**Leituras.** Blitzstein e Hwang, cap. 2 — Conditional Probability; Gill, cap. 7; Agresti, cap. 2.
+:::
+
+### Tópico 5 — Variáveis aleatórias e distribuições discretas {#topico-5}
+
+::: {.callout-note collapse="true"}
+## Semana 5 · Lab 4
+
+**Conteúdo.** Variável aleatória como função; função de massa de probabilidade e função de distribuição acumulada; esperança como operador e suas propriedades; variância e desvio-padrão; distribuições Bernoulli, binomial, geométrica e Poisson, com os processos que cada uma descreve.
+
+**Por que importa.** As propriedades do operador esperança aprendidas aqui são o que torna demonstrável a não-tendenciosidade do estimador de MQO (Tópico 11). A distinção entre uma variável aleatória e sua realização é a mesma distinção entre erro e resíduo, que reaparece em toda a Parte IV.
+
+**Laboratório.** Gerar e visualizar distribuições discretas em Stata; verificar propriedades do operador esperança por simulação; ajustar uma Poisson a contagens reais de eventos políticos.
+
+**Leituras.** Blitzstein e Hwang, cap. 3 — Random Variables and their Distributions; cap. 4 — Expectation; Moore e Siegel, cap. 10.
+:::
+
+### Tópico 6 — Distribuições contínuas {#topico-6}
+
+::: {.callout-note collapse="true"}
+## Semana 6 · Lab 5
+
+**Conteúdo.** Variáveis aleatórias contínuas; função densidade de probabilidade e sua relação com a integral; função de distribuição acumulada; distribuições uniforme, normal e exponencial; padronização e escores-z; percentis de uma distribuição; aproximação normal.
+
+**Conexão com o Tópico 2.** A densidade só se torna inteligível com a integral como área acumulada — motivo pelo qual o cálculo foi posicionado na segunda semana do curso.
+
+**Laboratório.** Funções de distribuição em Stata (`normal()`, `normalden()`, `invnormal()`); cálculo de probabilidades sob a curva normal; comparação entre densidade teórica e histograma empírico.
+
+**Leituras.** Blitzstein e Hwang, cap. 5 — Continuous Random Variables; Moore e Siegel, cap. 11; Gill, cap. 8.
+:::
+
+### Tópico 7 — Distribuições conjuntas, covariância e correlação {#topico-7}
+
+::: {.callout-note collapse="true"}
+## Semana 7 · Lab 6
+
+**Conteúdo.** Distribuições conjuntas, marginais e condicionais; independência de variáveis aleatórias; covariância e correlação como parâmetros populacionais; esperança e variância de somas e de combinações lineares; funções de variáveis aleatórias.
+
+**Por que importa.** A covariância definida aqui é o parâmetro populacional que o numerador do coeficiente de regressão estima (Tópico 11). As regras de variância de combinações lineares são o que permite derivar o erro-padrão de um estimador.
+
+**Laboratório.** Simulação de distribuições conjuntas com correlação controlada; verificação empírica das regras de variância de somas; construção de uma matriz de covariância.
+
+**Leituras.** Blitzstein e Hwang, cap. 7 — Joint Distributions; Moore e Siegel, cap. 11; [PG]{.badge .text-bg-warning} Wooldridge, Apêndice B.
+:::
+
+### Tópico 8 — Esperança condicional e teoremas limite {#topico-8}
+
+::: {.callout-note collapse="true"}
+## Semana 8 · Lab 7
+
+**Conteúdo.** Esperança condicional e suas propriedades; a lei da esperança iterada; a esperança condicional como melhor previsor; desigualdades (Markov, Chebyshev); Lei dos Grandes Números; Teorema Central do Limite; convergência em probabilidade e em distribuição, no nível intuitivo.
+
+**Por que importa.** A esperança condicional definida aqui é exatamente o que a regressão estima. Ao chegar ao Tópico 11, a reta de regressão pode ser compreendida como uma esperança condicional:
+
+$$
+E[Y \mid X = x] = \beta_0 + \beta_1 x
+$$
+
+**Laboratório.** Visualização de esperanças condicionais por bin scatter, antecipando graficamente a reta de regressão; simulação do TCL a partir de uma população assimétrica conhecida, variando o tamanho da amostra.
+
+**Leituras.** Blitzstein e Hwang, cap. 9 — Conditional Expectation; cap. 10 — Inequalities and Limit Theorems; Agresti, cap. 4.
+:::
+
+::: {.callout-important}
+## PROVA PARCIAL — Semana 9
+
+Escrita, sem consulta, cobrindo os Tópicos 1 a 8 — fundamentos matemáticos e todo o bloco de probabilidade. Formulário fornecido. Não há laboratório avaliado nesta semana.
+:::
+
+## Parte III — Dos Dados à Inferência (Tópicos 9–10)
+
+### Tópico 9 — Estatística descritiva {#topico-9}
+
+::: {.callout-note collapse="true"}
+## Semana 10 · Lab 8
+
+**Conteúdo.** Amostra e população; estatística amostral como estimador de um parâmetro populacional; média, variância e desvio-padrão amostrais; por que o denominador é $n-1$; percentis e quartis; PDF e CDF empíricas; escores-z; covariância e correlação amostrais; diferença de médias versus média das diferenças; princípios de visualização.
+
+**O ganho de ordenação.** Cada quantidade desta semana já tem contrapartida populacional conhecida dos Tópicos 5 a 8. A média amostral estima $E[X]$; a covariância amostral estima $\operatorname{Cov}(X,Y)$. Os alunos não aprendem fórmulas novas — aprendem a estimar objetos que já compreendem.
+
+**Laboratório.** `summarize, detail`, `tabstat`, `histogram`, `kdensity`, `correlate`; comparação entre densidade empírica e teórica; exercício crítico com a mesma variável resumida de quatro maneiras.
+
+**Leituras.** Agresti, cap. 3; Kellstedt e Whitten, cap. 6 — Getting to Know Your Data; Gill, cap. 8.
+:::
+
+### Tópico 10 — Estimação, intervalos de confiança e testes de hipóteses {#topico-10}
+
+::: {.callout-note collapse="true"}
+## Semana 11 · Lab 9 · [PG]{.badge .text-bg-warning} proposta da nota de pesquisa
+
+**Conteúdo.** Amostragem aleatória; a distribuição amostral de um estimador; propriedades de um bom estimador — não-tendenciosidade, eficiência, consistência; erro-padrão; construção e interpretação de intervalos de confiança; lógica do teste de hipóteses; erros tipo I e tipo II; poder estatístico; o que um valor-p é e o que não é.
+
+**Laboratório.** Verificação empírica da cobertura de 95% dos intervalos de confiança; `ttest` e `prtest` em dados reais.
+
+**Leituras.** Kellstedt e Whitten, cap. 7 e 8; Agresti, cap. 5 e 6; Wooldridge, Apêndice C; Gelman e Stern (2006).
+:::
+
+## Parte IV — O Modelo de Regressão Linear (Tópicos 11–14)
+
+### Tópico 11 — Regressão bivariada e seus pressupostos {#topico-11}
+
+::: {.callout-note collapse="true"}
+## Semana 12 · Lab 10
+
+**Conteúdo.** A regressão como estimação da esperança condicional do Tópico 8; derivação do estimador de MQO pela condição de primeira ordem; interpretação de intercepto e inclinação; resíduos versus erros; pressupostos do modelo clássico e o que cada um garante; Teorema de Gauss-Markov e o significado de "BLUE".
+
+**Laboratório.** `regress` com uma variável explicativa; leitura completa da saída do Stata, campo por campo; gráfico de dispersão com reta ajustada; análise gráfica de resíduos.
+
+**Leituras.** Kellstedt e Whitten, cap. 9; Gujarati e Porter, cap. 2 e 3; Wooldridge, cap. 2.
+:::
+
+### Tópico 12 — Inferência no modelo de regressão {#topico-12}
+
+::: {.callout-note collapse="true"}
+## Semana 13 · Lab 11
+
+**Conteúdo.** Distribuição amostral dos coeficientes estimados; erro-padrão do coeficiente e o que o faz crescer ou encolher; teste $t$ e intervalo de confiança para um coeficiente; teste $F$ e hipóteses conjuntas; $R^2$ e $R^2$ ajustado, com suas limitações.
+
+**Laboratório.** `test` e `testparm` para hipóteses conjuntas; construção manual do teste $t$ a partir dos componentes da saída; leitura crítica de uma tabela de regressão publicada.
+
+**Leituras.** Gujarati e Porter, cap. 4 e 5; Wooldridge, cap. 4; Beck (2010).
+:::
+
+### Tópico 13 — Regressão múltipla, variáveis qualitativas e interações {#topico-13}
+
+::: {.callout-note collapse="true"}
+## Semana 14 · Lab 12
+
+**Conteúdo.** De uma para $k$ variáveis explicativas; a interpretação *ceteris paribus* e sua relação com a independência condicional do Tópico 4; viés de variável omitida — direção e magnitude; variáveis dummy e a armadilha da dummy; categorias de referência; termos interativos e por que o coeficiente de um termo constitutivo muda de significado na presença da interação; efeitos marginais condicionais.
+
+**Laboratório.** Construção incremental de modelos; demonstração empírica do viés de variável omitida; notação de variáveis fatoriais (`i.`, `c.`, `##`); `margins` e `marginsplot` para efeitos marginais condicionais; replicação de um resultado de Samuels (2000).
+
+**Leituras.** Kellstedt e Whitten, cap. 10 e 11; Gujarati e Porter, cap. 7, 8 e 9; Wooldridge, cap. 3 e 7; Brambor, Clark e Golder (2006); Samuels (2000); [PG]{.badge .text-bg-warning} Angrist e Pischke, cap. 3; [PG]{.badge .text-bg-warning} Braumoeller (2004).
+:::
+
+### Tópico 14 — Diagnósticos e interpretação de resultados {#topico-14}
+
+::: {.callout-note collapse="true"}
+## Semana 15 · Lab 13 · [PG]{.badge .text-bg-warning} entrega da nota de pesquisa
+
+**Conteúdo.** Multicolinearidade: efeito sobre erros-padrão e por que raramente é o problema que o aluno imagina; VIF. Heterocedasticidade: consequências, detecção e erros-padrão robustos e agrupados. Forma funcional: logs e quadráticos. Interpretação: por que uma tabela de coeficientes não é uma resposta; valores previstos, primeiras diferenças e efeitos marginais; comunicação da incerteza.
+
+**Nota sobre software.** A referência conceitual é King, Tomz e Wittenberg (2000), e o curso adota os comandos nativos `margins` e `marginsplot`, que incorporaram a lógica originalmente implementada no pacote Clarify. O artigo continua obrigatório; o pacote não é mais utilizado.
+
+**Laboratório.** `estat vif`; `estat hettest`; comparação entre `regress`, `regress, robust` e `regress, cluster()`; `margins, at()` e `margins, dydx()`; exercício de reescrita de um parágrafo de resultados em linguagem substantiva.
+
+**Leituras.** Gujarati e Porter, cap. 10 e 11; Wooldridge, cap. 6 e 8; King, Tomz e Wittenberg (2000); [PG]{.badge .text-bg-warning} Angrist e Pischke, cap. 8.
+:::
+
+::: {.callout-important}
+## PROVA FINAL — Semana 16
+
+Escrita, sem consulta, cobrindo os Tópicos 9 a 14 — estatística descritiva, inferência e o modelo de regressão linear. Pressupõe o conteúdo da Parte II, mas não o avalia diretamente. Formulário fornecido.
+
+[PG]{.badge .text-bg-warning} A nota de pesquisa dos alunos de pós-graduação é entregue na semana 15.
+:::
+
+```{=html}
+<!-- ESCOLHA: botões "Abrir todos / Fechar todos". Se não quiser, apague
+     este bloco inteiro e o bloco ::: {.botoes-abrir} lá em cima. -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  function alternar(abrir) {
+    // cada caixa que abre/fecha tem um cabeçalho clicável;
+    // clicamos só nas que estão no estado oposto ao desejado
+    document.querySelectorAll(".callout-header[data-bs-toggle='collapse']").forEach(function (cab) {
+      var aberta = cab.getAttribute("aria-expanded") === "true";
+      if (aberta !== abrir) cab.click();
+    });
+  }
+  document.getElementById("abrir-todos").addEventListener("click", function () { alternar(true); });
+  document.getElementById("fechar-todos").addEventListener("click", function () { alternar(false); });
+
+  // Ao clicar num tópico no Sumário (ou abrir um link como aulas.html#topico-4),
+  // a caixa daquele tópico abre sozinha.
+  function abrirDoEndereco() {
+    var id = decodeURIComponent(window.location.hash.slice(1));
+    if (id.indexOf("topico-") !== 0) return;   // só para links de tópico, não de Parte
+    var secao = document.getElementById(id);
+    if (!secao) return;
+    var cab = secao.querySelector(".callout-header[data-bs-toggle='collapse']");
+    if (cab && cab.getAttribute("aria-expanded") !== "true") cab.click();
+  }
+  window.addEventListener("hashchange", abrirDoEndereco);
+  abrirDoEndereco();
+});
+</script>
+```
