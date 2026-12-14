@@ -8,29 +8,26 @@ lang: pt               # textos automáticos do quarto em português
 #------------ esqueleto dos cliques do site e qual o site
 
 website:
-  title: "Métodos Quantitativos · FLP 406 / FLS 5028"   # ESCOLHA: nome no canto da barra de cima
+  title: "Métodos Quantitativos Aplicados à Ciência Política e à Análise de Políticas Públicas · FLP 406 / FLS 5028"
   site-url: "https://lorena-barberia.github.io/Quant_Methods_PoliSci_Public_Policy/"
   repo-url: "https://github.com/lorena-barberia/Quant_Methods_PoliSci_Public_Policy"
   search: true                  # true = com buscador; false = sem buscador
   page-navigation: true         # true = setas "anterior / próxima" no pé de cada página - achei que deixa bem intuitivo
   back-to-top-navigation: true  # true clicar em link para voltar ao topo
   
-#------------ a parte das barras em cima
+#------------ barra de cima (as abas)
 
   navbar:
-    background: primary   # opções disponíveis: primary, secondary, light, dark, cor específica - ex: "#1d4e89"
-    # logo: imagens_logo/usp.png   # tirar o "#" quando tiver o arquivo do logo da usp (se tivermos)
-    left:                 # left - cada item aqui esteja em uma aba
-      - text: "Início"
-        href: index.qmd
+    background: primary   # primary, secondary, light, dark, ou uma cor - ex: "#1d4e89"
+    # logo: imagens_logo/usp.png   # tirar o "#" quando tiver o arquivo do logo
+    left:                 # cada item aqui é uma aba
       - text: "Programa"
-        href: programa/index.qmd
-      - text: "Labs"
-        href: labs/index.qmd
-      # para nova abas futuro: padrão é: "- text / href" 
-    right:                # itens alinhados na direita
-      - icon: translate   # menu de idioma + as configurações necessárias (copiei no google)
-        text: "Idioma"    
+        href: index.qmd
+      - text: "Aulas e Labs"
+        href: aulas.qmd
+    right:                
+      - icon: translate   # menu de idioma (só funciona com o site publicado)
+        text: "Idioma"
         menu:
           - text: "Português (original)"
             href: "https://lorena-barberia.github.io/Quant_Methods_PoliSci_Public_Policy/"
@@ -38,43 +35,25 @@ website:
             href: "https://lorena--barberia-github-io.translate.goog/Quant_Methods_PoliSci_Public_Policy/?_x_tr_sl=pt&_x_tr_tl=en&_x_tr_hl=en"
           - text: "Español (traducción automática)"
             href: "https://lorena--barberia-github-io.translate.goog/Quant_Methods_PoliSci_Public_Policy/?_x_tr_sl=pt&_x_tr_tl=es&_x_tr_hl=es"
-      - icon: github      # apagar as linhas se não quiser o ícone do GitHub
+      - icon: github     
         href: "https://github.com/lorena-barberia/Quant_Methods_PoliSci_Public_Policy"
-        
-# --- sumarário na esquerda com clicável
 
-  sidebar:
-    - id: programa        
-      title: "Programa"
-      style: "docked"     # estilo do sumário - "docked" (colado) - "floating" (solto)
-      contents:           # itens do dentro do sumário 
-        - programa/index.qmd
-        # as aulas entram aqui, agrupadas por parte:
-        # - section: "Parte I · Fundamentos matemáticos"
-        #   contents:
-        #     - programa/aula-01.qmd
-        #     - programa/aula-02.qmd
-
-    - id: labs
-      title: "Labs"
-      style: "docked"
-      contents:
-        - labs/index.qmd
-        # labs entram aqui.
-        
-# ----- rodapé 
+#------------ rodapé
 
   page-footer:
-    left: "Universidade de São Paulo · FFLCH · Departamento de Ciência Política"
-    right: "Professora Doutora Lorena Guadalupe Barberia"
+    left: |
+      [Universidade de São Paulo](https://www5.usp.br/)\
+      [Faculdade de Filosofia, Letras e Ciências Humanas (FFLCH)](https://www.fflch.usp.br/)\
+      [Departamento de Ciência Política (DCP)](https://dcp.fflch.usp.br/)   
+    right: "[Professora Doutora Lorena Guadalupe Barberia](https://lorena-barberia.github.io/)"
 
-# ------ aparência
+#------------ aparência
 
 format:
   html:
     theme:
-      light: cosmo    # tipos: cosmo, flatly, litera, lumen, lux, minty, pulse, sandstone, simplex, spacelab, united, yeti, zephyr
-      dark: darkly    # tipos: darkly, cyborg, slate, solar, superhero // sem escuro - trocar as linhas theme/light/dark >> para >> theme: cosmo
-    toc: true                 # true > sumário na página com os títulos 
-    toc-location: right       # right 
-    toc-title: "Nesta página"
+      light: [flatly, usp-light.scss]    # cosmo, flatly, litera, lumen, lux, minty, pulse, sandstone, simplex, spacelab, united, yeti, zephyr
+      dark: [darkly, usp-dark.scss]    # darkly, cyborg, slate, solar, superhero
+    toc: true                 # sumário com os títulos da página
+    toc-location: left        # sumário clicável à esquerda
+    toc-title: "Sumário"
