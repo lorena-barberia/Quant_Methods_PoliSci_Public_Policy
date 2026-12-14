@@ -1,5 +1,220 @@
 ---
 title: "Programa"
+subtitle: "Métodos Quantitativos Aplicados à Ciência Política e à Análise de Políticas Públicas · 2027"
+toc-depth: 2                  # o Sumário mostra as seções (##)
 ---
 
-Em construção.
+<!-- ================================================================
+  ABA "PROGRAMA" (página inicial do site)
+  - Cada "## Título" vira uma seção e aparece no Sumário à esquerda.
+  - Tabelas: linhas com | separando colunas; a 2ª linha (|---|) é obrigatória.
+  - [texto]{.badge .text-bg-warning} = etiqueta colorida (usada no [PG]).
+================================================================= -->
+
+[Programa completo (PDF)](arquivos/Methods_1_2027.pdf){.btn .btn-outline-primary}
+
+## Informações da disciplina
+
+| | |
+|---|---|
+| Graduação | **FLP 406** — Métodos e Técnicas de Pesquisa em Ciência Política |
+| Pós-graduação | **FLS 5028** — oferta conjunta, com exigência adicional |
+| Semestre | 1º semestre de 2027 |
+| Docente | Profa. Dra. Lorena G. Barberia |
+| Contato | [lorenabarberia@usp.br](mailto:lorenabarberia@usp.br) |
+| Carga horária | 4 créditos-aula (a confirmar junto à Secretaria) |
+| Formato semanal | 1 aula expositiva + 1 laboratório em Stata |
+
+As duas turmas assistem às mesmas aulas e fazem os mesmos laboratórios e provas. Os alunos de FLS 5028 têm leituras adicionais marcadas com [PG]{.badge .text-bg-warning} e entregam uma nota de pesquisa (*research note*).
+
+## Visão geral do curso
+
+Ao final do semestre, o aluno dominará a teoria da probabilidade necessária para compreender a inferência estatística, e será capaz de estimar e interpretar modelos de regressão aplicados a questões de ciência política e de avaliação de políticas públicas.
+
+A disciplina se organiza em 14 tópicos distribuídos em quatro partes cumulativas:
+
+1. **Fundamentos matemáticos (Tópicos 1–2).** Notação, funções, cálculo diferencial e integral, álgebra matricial.
+2. **Probabilidade (Tópicos 3–8).** Esperança condicional, a Lei dos Grandes Números e o Teorema Central do Limite.
+3. **Dos dados à inferência (Tópicos 9–10).** Estatística descritiva como estimação; estimação, intervalos de confiança e testes de hipóteses.
+4. **O modelo de regressão linear (Tópicos 11–14).** Do modelo bivariado aos diagnósticos e à interpretação de resultados.
+
+O curso parte do princípio de que estatística se aprende fazendo. Cada tópico combina aula expositiva e laboratórios. O conteúdo de cada tópico está na aba [Aulas e Labs](aulas.qmd).
+
+## Objetivos de aprendizagem
+
+**Todos os alunos (FLP 406 e FLS 5028).** Ao final da disciplina, o aluno deve ser capaz de:
+
+1. Ler uma equação de um artigo publicado e traduzi-la em uma frase em português que explique o que a função ou o modelo afirma.
+2. Calcular probabilidades condicionais e aplicar a Regra de Bayes a problemas substantivos de política e de saúde pública.
+3. Identificar a distribuição de probabilidade apropriada a um processo gerador de dados e calcular sua esperança e variância.
+4. Explicar o que é esperança condicional e por que ela é o objeto que a regressão estima.
+5. Enunciar a Lei dos Grandes Números e o Teorema Central do Limite e explicar por que justificam a inferência.
+6. Interpretar corretamente intervalos de confiança e valores-p, reconhecendo os erros de leitura mais comuns na literatura.
+7. Derivar o estimador de Mínimos Quadrados Ordinários (MQO) para o caso bivariado e explicar o que cada pressuposto garante.
+8. Estimar modelos de regressão múltipla no Stata e interpretar coeficientes, erros-padrão, intervalos de confiança e medidas de ajuste.
+9. Apresentar resultados em quantidades de interesse substantivo — efeitos marginais, valores previstos, primeiras diferenças.
+10. Produzir análise reproduzível: do-files comentados, dados documentados, resultados que outra pessoa consegue replicar.
+
+**Objetivos adicionais (FLS 5028).** Além dos anteriores, o aluno de pós-graduação deve ser capaz de:
+
+1. Identificar um problema de especificação ou de inferência em trabalho publicado e sustentar o diagnóstico com análise própria.
+
+## Público-alvo e pré-requisitos
+
+A disciplina é oferecida conjuntamente à graduação (**FLP 406**) e à pós-graduação (**FLS 5028**) em Ciência Política e em áreas afins de análise de políticas públicas. Todos acompanham o mesmo conteúdo, os mesmos laboratórios e as mesmas provas; os alunos de FLS 5028 têm leituras adicionais marcadas [PG]{.badge .text-bg-warning} e entregam uma nota de pesquisa.
+
+**Pré-requisito formal:** MAE0116 — Noções de Estatística, ou disciplina equivalente.
+
+**Diagnóstico inicial.** Na primeira semana os alunos respondem a um questionário diagnóstico curto, sem nota, sobre notação e álgebra. O resultado orienta a calibragem dos laboratórios iniciais e identifica quem deve procurar o monitor desde o início.
+
+**Conhecimento de Stata não é pré-requisito.** O software é ensinado a partir do primeiro laboratório.
+
+## Metodologia
+
+Cada tópico ocupa uma semana e se divide em aula expositiva e laboratório. A ênfase está na aprendizagem ativa: o tempo de exposição formal é mantido no mínimo necessário para que o aluno consiga trabalhar sozinho no laboratório.
+
+| Momento | Duração | O que acontece |
+|---|:---:|---|
+| Aula expositiva | ≈ 2h | Conceito, derivação quando necessária, e um exemplo substantivo de ciência política ou de políticas públicas |
+| Laboratório | ≈ 2h | Aplicação em Stata sobre dados reais, em duplas, com do-file guiado |
+| Trabalho individual | — | Conclusão do laboratório, entregue antes da aula seguinte |
+
+## Monitorias
+
+As monitorias são parte integrante da disciplina, e não um recurso opcional de apoio. A presença é obrigatória e registrada junto com a das aulas expositivas. É nas monitorias que se faz boa parte do trabalho prático do curso — aplicação em Stata, discussão dos exercícios da semana e esclarecimento das derivações apresentadas em aula —, de modo que a ausência compromete diretamente a entrega do laboratório correspondente. Ausências justificadas devem ser comunicadas à docente com antecedência.
+
+| Monitor(a) | Turma |
+|---|---|
+| Dara Aparecida Vilela Pinto | Vespertino |
+| Felipe José Miguel Garcia | Vespertino |
+| Flora Araujo Costa | Noturno |
+| Gabriel Pinho Brochado | Noturno |
+| Gabriel Rodrigues | Noturno |
+
+<!-- ESCOLHA: para mostrar o e-mail, troque o nome por um link, por exemplo:
+[Nome do Monitor](mailto:email@usp.br)
+Atenção: e-mails em site público costumam atrair spam. -->
+
+## Software e organização do trabalho
+
+Todo o curso é ministrado em **Stata**. Os dados dos laboratórios são disponibilizados em formato `.dta` e os do-files de apoio são distribuídos antes de cada laboratório.
+
+**Exigência de do-file.** A partir do Tópico 2, toda entrega é feita por do-file, nunca por comandos digitados diretamente no console. O do-file deve rodar do início ao fim em uma sessão limpa do Stata e produzir os resultados entregues. Esta exigência é avaliada em todos os laboratórios.
+
+**Estrutura de pastas exigida.** Cada entrega segue a mesma organização:
+
+```text
+nome-sobrenome-lab-NN/
+  dados/        dados originais, nunca modificados
+  codigo/       do-files numerados (01-limpeza.do, 02-analise.do)
+  resultados/   tabelas e graficos gerados pelo codigo
+  LEIAME.txt    o que rodar, em que ordem, e com qual versao do Stata
+```
+
+**Comandos centrais do curso.** O curso ensina explicitamente `regress`, `margins`, `marginsplot`, `estimates table` e as famílias de testes de diagnóstico, além das funções de distribuição usadas na Parte II. A interpretação de resultados (Tópico 14) é construída sobre `margins` e `marginsplot`, nativos do Stata, e não sobre o pacote Clarify — este último permanece como leitura conceitual.
+
+**Recursos de apoio em Stata:**
+
+- Germán Rodríguez, *Stata Tutorial*, Princeton University — <https://data.princeton.edu/stata/>
+- UCLA OARC Statistical Methods and Data Analytics — <https://stats.oarc.ucla.edu/stata/>
+
+## Avaliação
+
+A avaliação difere entre os dois níveis. Alunos de graduação (**FLP 406**) são avaliados por laboratórios e provas. Alunos de pós-graduação (**FLS 5028**) têm, além disso, uma nota de pesquisa.
+
+| Componente | FLP 406 | FLS 5028 |
+|---|:---:|:---:|
+| 13 laboratórios avaliados | 50% | 30% |
+| Prova parcial (semana 9) | 25% | 20% |
+| Prova final (semana 16) | 25% | 20% |
+| Nota de pesquisa | — | 30% |
+| **Total** | **100%** | **100%** |
+
+**Laboratórios.** Cada tópico tem um laboratório, e o laboratório é a forma de avaliação contínua do curso — não há listas de exercícios separadas. O trabalho começa em sala, em duplas, e é concluído individualmente até a aula seguinte. Cada entrega consiste em um documento e/ou um do-file comentado e nas respostas que ele gera. São 13 laboratórios avaliados: o da semana 1 é diagnóstico e não recebe nota, e não há laboratório nas semanas de prova.
+
+Os laboratórios 1 a 7 acompanham a matemática e a probabilidade e exigem mais trabalho a lápis do que computacional; os laboratórios 8 a 13 invertem essa proporção.
+
+**Prova parcial — semana 9.** Escrita e sem consulta, cobre os Tópicos 1 a 8: fundamentos matemáticos e todo o bloco de probabilidade. Não cobre regressão, que ainda não terá sido apresentada. Avalia derivação, cálculo de probabilidades, manipulação de distribuições e interpretação. Não exige memorização de fórmulas, fornecidas em formulário anexo.
+
+**Prova final — semana 16.** Escrita e sem consulta, cobre os Tópicos 9 a 14: estatística descritiva, inferência e o modelo de regressão linear. Pressupõe o domínio da Parte II, sem avaliá-la diretamente. Inclui a leitura e a crítica dos resultados produzidos por uma regressão linear.
+
+### Nota de pesquisa — apenas para alunos inscritos na FLS 5028
+
+Uma nota curta (*research note*, de 6 a 10 páginas) sobre um problema metodológico identificado em um artigo publicado: uma escolha de especificação questionável, uma interação mal interpretada, um erro-padrão inadequado à estrutura dos dados, uma inferência que os dados não sustentam. A nota deve **identificar o problema, explicar por que ele importa e sustentar o argumento com análise própria** — reestimação, simulação ou demonstração algébrica, conforme o caso.
+
+Não se trata de uma replicação completa nem de um artigo original: o objetivo é exercitar a leitura crítica.
+
+| Etapa | Prazo | O que se entrega |
+|---|:---:|---|
+| Proposta | Semana 11 | Artigo escolhido, problema identificado em um parágrafo, evidência disponível |
+| Entrega final | Semana 15 | Nota + código e dados de apoio |
+
+**Critérios de correção da nota de pesquisa:** correção do diagnóstico metodológico (35%), qualidade da análise de apoio (30%), clareza do argumento (20%), reprodutibilidade do código (15%).
+
+## Replicação e integridade acadêmica
+
+A transparência é tratada como competência técnica avaliável.
+
+**Padrão de reprodutibilidade exigido.** Toda análise entregue deve satisfazer três condições:
+
+1. Os dados originais não são modificados — toda transformação ocorre em código.
+2. O código roda do início ao fim em uma sessão limpa, sem intervenção manual.
+3. O laboratório não é produzido por IA.
+
+**Uso de inteligência artificial generativa.** Ferramentas de IA podem ser usadas para limpar código, esclarecer conceitos e revisar a escrita. Não podem ser usadas para gerar a análise substantiva nem o texto interpretativo entregue como trabalho próprio. Quando uma ferramenta de IA for usada em qualquer entrega, o LEIAME deve registrar qual ferramenta, em que etapa e com que finalidade. A regra operacional é simples: o aluno deve ser capaz de explicar e defender cada linha de código entregue, em arguição oral, sem consultar a ferramenta.
+
+## Calendário resumido
+
+O semestre consiste em uma disciplina de 16 semanas: 14 tópicos e duas semanas de prova. Clique em um tópico para ver o conteúdo.
+
+| Sem. | Parte | Tópico | Entrega |
+|:---:|:---:|---|---|
+| 1 | I | [1. Ganhando confiança com a notação](aulas.qmd#topico-1) | Lab diagnóstico (sem nota) |
+| 2 | I | [2. Cálculo e álgebra matricial](aulas.qmd#topico-2) | Lab 1 |
+| 3 | II | [3. Fundamentos da probabilidade](aulas.qmd#topico-3) | Lab 2 |
+| 4 | II | [4. Probabilidade condicional e Bayes](aulas.qmd#topico-4) | Lab 3 |
+| 5 | II | [5. Variáveis aleatórias e distribuições discretas](aulas.qmd#topico-5) | Lab 4 |
+| 6 | II | [6. Distribuições contínuas](aulas.qmd#topico-6) | Lab 5 |
+| 7 | II | [7. Distribuições conjuntas e covariância](aulas.qmd#topico-7) | Lab 6 |
+| 8 | II | [8. Esperança condicional e teoremas limite](aulas.qmd#topico-8) | Lab 7 |
+| 9 | — | **PROVA PARCIAL** (Tópicos 1–8) | Prova |
+| 10 | III | [9. Estatística descritiva e dados na prática](aulas.qmd#topico-9) | Lab 8 |
+| 11 | III | [10. Estimação, IC e testes de hipóteses](aulas.qmd#topico-10) | Lab 9 · [PG]{.badge .text-bg-warning} proposta da nota |
+| 12 | IV | [11. Regressão bivariada e seus pressupostos](aulas.qmd#topico-11) | Lab 10 |
+| 13 | IV | [12. Inferência no modelo de regressão](aulas.qmd#topico-12) | Lab 11 |
+| 14 | IV | [13. Regressão múltipla, qualitativas e interações](aulas.qmd#topico-13) | Lab 12 |
+| 15 | IV | [14. Diagnósticos e interpretação de resultados](aulas.qmd#topico-14) | Lab 13 · [PG]{.badge .text-bg-warning} nota de pesquisa |
+| 16 | — | **PROVA FINAL** (Tópicos 9–14) | Prova |
+
+**Distribuição dos laboratórios.** O laboratório da semana 1 é diagnóstico e não recebe nota; não há laboratório nas semanas 9 e 16, reservadas às provas. Restam 13 laboratórios avaliados.
+
+**Observação sobre o calendário da nota de pesquisa.** Alunos de pós-graduação propõem o problema metodológico na semana 11, antes de terem estimado sua primeira regressão no curso. Isso é deliberado: o diagnóstico de um problema de especificação ou de inferência depende mais da Parte II do que da Parte IV. Ainda assim, recomenda-se orientar a escolha para artigos cujo resultado principal seja estimado por MQO.
+
+## Bibliografia
+
+### Livros-texto principais
+
+- Agresti, Alan. 2018. *Statistical Methods for the Social Sciences*. 5ª ed. Boston: Pearson.
+- Blitzstein, Joseph K., e Jessica Hwang. 2019. *Introduction to Probability*. 2ª ed. Boca Raton: Chapman and Hall/CRC.
+- Gill, Jeff. 2006. *Essential Mathematics for Political and Social Research*. Cambridge: Cambridge University Press.
+- Gujarati, Damodar N., e Dawn C. Porter. 2009. *Basic Econometrics*. 5ª ed. Boston: McGraw-Hill Irwin.
+- Kellstedt, Paul M., e Guy D. Whitten. 2018. *The Fundamentals of Political Science Research*. 3ª ed. Cambridge: Cambridge University Press.
+- Moore, Will H., e David A. Siegel. 2013. *A Mathematics Course for Political and Social Research*. Princeton: Princeton University Press.
+- Wooldridge, Jeffrey M. 2019. *Introductory Econometrics: A Modern Approach*. 7ª ed. Boston: Cengage.
+
+### Livros complementares
+
+- Angrist, Joshua D., e Jörn-Steffen Pischke. 2009. *Mostly Harmless Econometrics: An Empiricist's Companion*. Princeton: Princeton University Press.
+
+### Artigos
+
+- Beck, Nathaniel. 2010. "Making Regression and Related Output More Helpful to Users." *The Political Methodologist* 18(1): 4–9.
+- Gelman, Andrew, e Hal Stern. 2006. "The Difference Between 'Significant' and 'Not Significant' is not Itself Statistically Significant." *The American Statistician* 60(4): 328–331.
+- King, Gary, Michael Tomz, e Jason Wittenberg. 2000. "Making the Most of Statistical Analyses: Improving Interpretation and Presentation." *American Journal of Political Science* 44(2): 341–355.
+
+### Tutoriais de Stata
+
+- Baum, Christopher F. 2006. *An Introduction to Modern Econometrics Using Stata*. College Station: Stata Press.
+- Cameron, A. Colin, e Pravin K. Trivedi. 2010. *Microeconometrics Using Stata*. Ed. revisada. College Station: Stata Press.
+- Rodríguez, Germán. *Stata Tutorial*. Princeton University. <https://data.princeton.edu/stata/>
+- UCLA OARC. *Statistical Methods and Data Analytics — Stata*. <https://stats.oarc.ucla.edu/stata/>
