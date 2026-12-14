@@ -7,13 +7,6 @@
     "text": "Abrir todos Fechar todos\nPG = leitura ou entrega adicional para FLS 5028 (pós-graduação)."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Programa",
-    "section": "",
-    "text": "Programa completo (PDF)"
-  },
-  {
     "objectID": "aulas.html#parte-i-fundamentos-matemáticos-tópicos-12",
     "href": "aulas.html#parte-i-fundamentos-matemáticos-tópicos-12",
     "title": "Programa da disciplina",
@@ -40,6 +33,13 @@
     "title": "Programa da disciplina",
     "section": "Parte IV — O Modelo de Regressão Linear (Tópicos 11–14)",
     "text": "Parte IV — O Modelo de Regressão Linear (Tópicos 11–14)\n\nTópico 11 — Regressão bivariada e seus pressupostos\n\n\n\n\n\n\nNotaSemana 12 · Lab 10\n\n\n\n\n\nConteúdo. A regressão como estimação da esperança condicional do Tópico 8; derivação do estimador de MQO pela condição de primeira ordem; interpretação de intercepto e inclinação; resíduos versus erros; pressupostos do modelo clássico e o que cada um garante; Teorema de Gauss-Markov e o significado de “BLUE”.\nLaboratório. regress com uma variável explicativa; leitura completa da saída do Stata, campo por campo; gráfico de dispersão com reta ajustada; análise gráfica de resíduos.\nLeituras. Kellstedt e Whitten, cap. 9; Gujarati e Porter, cap. 2 e 3; Wooldridge, cap. 2.\n\n\n\n\n\nTópico 12 — Inferência no modelo de regressão\n\n\n\n\n\n\nNotaSemana 13 · Lab 11\n\n\n\n\n\nConteúdo. Distribuição amostral dos coeficientes estimados; erro-padrão do coeficiente e o que o faz crescer ou encolher; teste \\(t\\) e intervalo de confiança para um coeficiente; teste \\(F\\) e hipóteses conjuntas; \\(R^2\\) e \\(R^2\\) ajustado, com suas limitações.\nLaboratório. test e testparm para hipóteses conjuntas; construção manual do teste \\(t\\) a partir dos componentes da saída; leitura crítica de uma tabela de regressão publicada.\nLeituras. Gujarati e Porter, cap. 4 e 5; Wooldridge, cap. 4; Beck (2010).\n\n\n\n\n\nTópico 13 — Regressão múltipla, variáveis qualitativas e interações\n\n\n\n\n\n\nNotaSemana 14 · Lab 12\n\n\n\n\n\nConteúdo. De uma para \\(k\\) variáveis explicativas; a interpretação ceteris paribus e sua relação com a independência condicional do Tópico 4; viés de variável omitida — direção e magnitude; variáveis dummy e a armadilha da dummy; categorias de referência; termos interativos e por que o coeficiente de um termo constitutivo muda de significado na presença da interação; efeitos marginais condicionais.\nLaboratório. Construção incremental de modelos; demonstração empírica do viés de variável omitida; notação de variáveis fatoriais (i., c., ##); margins e marginsplot para efeitos marginais condicionais; replicação de um resultado de Samuels (2000).\nLeituras. Kellstedt e Whitten, cap. 10 e 11; Gujarati e Porter, cap. 7, 8 e 9; Wooldridge, cap. 3 e 7; Brambor, Clark e Golder (2006); Samuels (2000); PG Angrist e Pischke, cap. 3; PG Braumoeller (2004).\n\n\n\n\n\nTópico 14 — Diagnósticos e interpretação de resultados\n\n\n\n\n\n\nNotaSemana 15 · Lab 13 · PG entrega da nota de pesquisa\n\n\n\n\n\nConteúdo. Multicolinearidade: efeito sobre erros-padrão e por que raramente é o problema que o aluno imagina; VIF. Heterocedasticidade: consequências, detecção e erros-padrão robustos e agrupados. Forma funcional: logs e quadráticos. Interpretação: por que uma tabela de coeficientes não é uma resposta; valores previstos, primeiras diferenças e efeitos marginais; comunicação da incerteza.\nNota sobre software. A referência conceitual é King, Tomz e Wittenberg (2000), e o curso adota os comandos nativos margins e marginsplot, que incorporaram a lógica originalmente implementada no pacote Clarify. O artigo continua obrigatório; o pacote não é mais utilizado.\nLaboratório. estat vif; estat hettest; comparação entre regress, regress, robust e regress, cluster(); margins, at() e margins, dydx(); exercício de reescrita de um parágrafo de resultados em linguagem substantiva.\nLeituras. Gujarati e Porter, cap. 10 e 11; Wooldridge, cap. 6 e 8; King, Tomz e Wittenberg (2000); PG Angrist e Pischke, cap. 8.\n\n\n\n\n\n\n\n\n\nImportantePROVA FINAL — Semana 16\n\n\n\nEscrita, sem consulta, cobrindo os Tópicos 9 a 14 — estatística descritiva, inferência e o modelo de regressão linear. Pressupõe o conteúdo da Parte II, mas não o avalia diretamente. Formulário fornecido.\nPG A nota de pesquisa dos alunos de pós-graduação é entregue na semana 15."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Programa",
+    "section": "",
+    "text": "Programa completo (PDF)"
   },
   {
     "objectID": "index.html#informações-da-disciplina",
